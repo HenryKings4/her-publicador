@@ -10,46 +10,58 @@
 <main>
 <p class="nav"><a href="index.html">Inicio</a> · <a href="terminos.html">Términos de servicio</a> · <a href="#english">English</a></p>
 <h1>Política de privacidad</h1>
-<p class="meta">HER Publicador · Vigente desde el 15 de diciembre de 2026</p>
+<p class="meta">HER Publicador · Actualizada el 15 de diciembre de 2026</p>
 
 <h2>1. Qué es esta aplicación</h2>
-<p>HER Publicador es una herramienta personal de Henry Reyes («Dr. Henry Reyes»). Se ejecuta solo en su computadora y sirve para subir sus propios videos educativos de ingeniería, como <strong>borradores</strong>, a su propia cuenta de TikTok. No es un servicio abierto al público y no tiene otros usuarios.</p>
+<p>HER Publicador es una herramienta personal de Henry Reyes («Dr. Henry Reyes»). Se ejecuta solo en su computadora y sirve para subir sus propios videos educativos de ingeniería a sus propias cuentas de <strong>TikTok</strong> (como borradores) y de <strong>YouTube</strong>. No es un servicio abierto al público y no tiene otros usuarios.</p>
 
 <h2>2. Datos a los que accede</h2>
-<p>Con la autorización del titular de la cuenta, mediante TikTok Login Kit, la aplicación usa únicamente:</p>
+<p>Solo con la autorización del titular de cada cuenta:</p>
+<h3>TikTok (TikTok Login Kit)</h3>
 <ul>
-<li><strong>Información básica del perfil</strong> (permiso <code>user.info.basic</code>): identificador de usuario (<em>open_id</em>) y nombre visible, para confirmar a qué cuenta se sube el contenido.</li>
-<li><strong>Subida de borradores</strong> (permiso <code>video.upload</code>): envía un video del propio titular a su bandeja de TikTok. El titular lo revisa, edita y decide si lo publica desde la app de TikTok.</li>
+<li><code>user.info.basic</code>: identificador (<em>open_id</em>) y nombre visible, para confirmar a qué cuenta se sube el contenido.</li>
+<li><code>video.upload</code>: envía un video del titular a su bandeja de borradores; él lo revisa y decide si lo publica desde la app de TikTok.</li>
 </ul>
-<p>No lee mensajes, seguidores, comentarios, contactos, ubicación ni ningún otro dato. No publica nada directamente.</p>
+<h3>YouTube (YouTube API Services / Google OAuth)</h3>
+<ul>
+<li><code>youtube.upload</code>: sube los videos del titular a su propio canal y les asigna su miniatura.</li>
+<li><code>youtube.readonly</code>: lee el nombre e identificador del canal (para confirmar que es el correcto) y el estado de procesamiento y privacidad de los videos que la propia herramienta subió.</li>
+</ul>
+<p>La herramienta no lee mensajes, comentarios, suscriptores, seguidores, contactos, estadísticas, ubicación ni ningún otro dato, y no modifica ni borra contenido existente.</p>
 
 <h2>3. Cómo se guardan</h2>
-<p>Los tokens de acceso que entrega TikTok se guardan en un archivo local dentro de la carpeta de usuario del titular, en su propia computadora. No se envían a servidores propios ni de terceros. Los registros de la herramienta no incluyen tokens ni contraseñas.</p>
+<p>Los tokens de acceso que entregan TikTok y Google se guardan en archivos locales dentro de la carpeta de usuario del titular, en su propia computadora. No se envían a servidores propios ni de terceros. Los registros de la herramienta no incluyen tokens ni contraseñas.</p>
 
 <h2>4. Con quién se comparten</h2>
-<p>Con nadie. Los datos no se venden, no se ceden y no se usan para publicidad ni análisis. La única comunicación es directa entre el equipo del titular y las API oficiales de TikTok.</p>
+<p>Con nadie. Los datos no se venden, no se ceden y no se usan para publicidad, análisis ni entrenamiento de modelos de IA. La única comunicación es directa entre el equipo del titular y las API oficiales de TikTok y de Google/YouTube.</p>
+<p>El uso y la transferencia de la información recibida de las API de Google se ajustan a la <a href="https://developers.google.com/terms/api-services-user-data-policy">Política de datos de usuario de los servicios de API de Google</a>, incluidos los requisitos de uso limitado (<em>Limited Use</em>).</p>
 
-<h2>5. Conservación y eliminación</h2>
-<p>Los tokens se conservan mientras la autorización esté vigente (TikTok la limita a 365 días). El titular puede revocar el acceso en cualquier momento desde la configuración de seguridad de su cuenta de TikTok (sección de aplicaciones con permisos) y borrar los archivos locales; con eso no queda ningún dato.</p>
+<h2>5. YouTube y Google</h2>
+<p>HER Publicador usa los servicios de API de YouTube. Al usarla se aplican las <a href="https://www.youtube.com/t/terms">Condiciones del servicio de YouTube</a> y la <a href="https://policies.google.com/privacy">Política de privacidad de Google</a>.</p>
 
-<h2>6. Menores de edad</h2>
+<h2>6. Conservación, revocación y eliminación</h2>
+<ul>
+<li><strong>Google/YouTube:</strong> el acceso se revoca en cualquier momento en <a href="https://myaccount.google.com/connections">myaccount.google.com/connections</a> (o en <a href="https://security.google.com/settings/security/permissions">la página de permisos de seguridad de Google</a>).</li>
+<li><strong>TikTok:</strong> en la configuración de seguridad de la cuenta, sección de aplicaciones con permisos (la autorización dura como máximo 365 días).</li>
+<li>La herramienta solo conserva, en la computadora del titular, los tokens y el registro de sus propias publicaciones (identificadores y enlaces). Al borrar sus archivos locales no queda ningún dato.</li>
+</ul>
+
+<h2>7. Menores de edad</h2>
 <p>La herramienta no está dirigida a menores ni recopila datos de terceros.</p>
 
-<h2>7. Cambios</h2>
-<p>Si esta política cambia, se actualizará en esta página con una nueva fecha de vigencia.</p>
-
-<h2>8. Contacto</h2>
-<p>Abre un <em>issue</em> en <a href="https://github.com/HenryKings4/her-publicador/issues">github.com/HenryKings4/her-publicador</a> o escribe un mensaje a la cuenta de TikTok «Dr. Henry Reyes».</p>
+<h2>8. Cambios y contacto</h2>
+<p>Si esta política cambia, se actualizará en esta página con nueva fecha. Contacto: <a href="https://github.com/HenryKings4/her-publicador/issues">github.com/HenryKings4/her-publicador</a> o mensaje a la cuenta de TikTok «Dr. Henry Reyes».</p>
 
 <hr>
 <section id="english" lang="en">
 <h1>Privacy Policy (English)</h1>
-<p class="meta">HER Publicador · Effective December 15, 2026</p>
-<p><strong>What it is.</strong> HER Publicador is a personal tool owned and used only by Henry Reyes («Dr. Henry Reyes»). It runs on his own computer and uploads his own educational engineering videos as <strong>drafts</strong> to his own TikTok account. It has no other users.</p>
-<p><strong>Data accessed.</strong> With the account owner's authorization through TikTok Login Kit, it uses only: basic profile information (<code>user.info.basic</code>: open_id and display name, to confirm the target account) and draft upload (<code>video.upload</code>: sends the owner's video to his TikTok inbox, where he reviews and decides whether to post it). It does not read messages, followers, comments, contacts, location or any other data, and it never posts directly.</p>
-<p><strong>Storage.</strong> Access tokens are stored only in a local file on the owner's computer. They are not sent to any other server. Logs never contain tokens or passwords.</p>
-<p><strong>Sharing.</strong> None. Data is not sold, shared, or used for advertising or analytics.</p>
-<p><strong>Retention and deletion.</strong> Tokens are kept while the authorization is valid (TikTok limits it to 365 days). The owner can revoke access at any time in TikTok's security settings (apps with permissions) and delete the local files.</p>
+<p class="meta">HER Publicador · Updated December 15, 2026</p>
+<p><strong>What it is.</strong> HER Publicador is a personal tool owned and used only by Henry Reyes («Dr. Henry Reyes»). It runs on his own computer and uploads his own educational engineering videos to his own <strong>TikTok</strong> account (as drafts) and his own <strong>YouTube</strong> channel. It has no other users.</p>
+<p><strong>Data accessed.</strong> Only with the account owner's authorization. TikTok: <code>user.info.basic</code> (open_id and display name, to confirm the target account) and <code>video.upload</code> (sends the owner's video to his TikTok drafts inbox). YouTube: <code>youtube.upload</code> (uploads the owner's videos to his own channel and sets their thumbnails) and <code>youtube.readonly</code> (reads the channel name and ID to confirm the right channel, and the processing and privacy status of the videos the tool itself uploaded). It does not read messages, comments, subscribers, followers, contacts, analytics or location, and it does not modify or delete existing content.</p>
+<p><strong>Storage.</strong> Access tokens are stored only in local files on the owner's computer. They are not sent to any other server. Logs never contain tokens or passwords.</p>
+<p><strong>Sharing.</strong> None. Data is not sold, shared, or used for advertising, analytics or AI model training. HER Publicador's use and transfer of information received from Google APIs adheres to the <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>, including the Limited Use requirements.</p>
+<p><strong>YouTube and Google.</strong> HER Publicador uses YouTube API Services. By using it you agree to the <a href="https://www.youtube.com/t/terms">YouTube Terms of Service</a>; see also the <a href="https://policies.google.com/privacy">Google Privacy Policy</a>.</p>
+<p><strong>Retention, revocation and deletion.</strong> Google/YouTube access can be revoked at any time at <a href="https://myaccount.google.com/connections">myaccount.google.com/connections</a> or the <a href="https://security.google.com/settings/security/permissions">Google security settings page</a>; TikTok access in TikTok's security settings (apps with permissions; at most 365 days). The tool only keeps, on the owner's computer, the tokens and a log of its own posts (IDs and links); deleting its local files removes all data.</p>
 <p><strong>Children.</strong> The tool is not directed to children and collects no third-party data.</p>
 <p><strong>Contact.</strong> Open an issue at <a href="https://github.com/HenryKings4/her-publicador/issues">github.com/HenryKings4/her-publicador</a> or message the TikTok account «Dr. Henry Reyes».</p>
 </section>
