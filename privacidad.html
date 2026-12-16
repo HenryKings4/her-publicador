@@ -13,7 +13,7 @@
 <p class="meta">HER Publicador · Actualizada el 15 de diciembre de 2026</p>
 
 <h2>1. Qué es esta aplicación</h2>
-<p>HER Publicador es una herramienta personal de Henry Reyes («Dr. Henry Reyes»). Se ejecuta solo en su computadora y sirve para subir sus propios videos educativos de ingeniería a sus propias cuentas de <strong>TikTok</strong> (como borradores) y de <strong>YouTube</strong>. No es un servicio abierto al público y no tiene otros usuarios.</p>
+<p>HER Publicador es una herramienta personal de Henry Reyes («Dr. Henry Reyes»). Se ejecuta solo en su computadora y sirve para subir sus propios videos educativos de ingeniería a sus propias cuentas de <strong>TikTok</strong> (como borradores), <strong>YouTube</strong>, <strong>Facebook</strong> (su Página) e <strong>Instagram</strong> (su cuenta profesional). No es un servicio abierto al público y no tiene otros usuarios.</p>
 
 <h2>2. Datos a los que accede</h2>
 <p>Solo con la autorización del titular de cada cuenta:</p>
@@ -27,13 +27,19 @@
 <li><code>youtube.upload</code>: sube los videos del titular a su propio canal y les asigna su miniatura.</li>
 <li><code>youtube.readonly</code>: lee el nombre e identificador del canal (para confirmar que es el correcto) y el estado de procesamiento y privacidad de los videos que la propia herramienta subió.</li>
 </ul>
+<h3>Facebook e Instagram (Meta Graph API)</h3>
+<ul>
+<li><code>pages_show_list</code>, <code>pages_read_engagement</code>, <code>pages_manage_posts</code>: identificar la Página del titular y publicar en ella sus Reels.</li>
+<li><code>pages_read_user_content</code>, <code>pages_manage_engagement</code>: Meta los exige únicamente para asignar la miniatura de un Reel; la herramienta no lee ni responde comentarios.</li>
+<li><code>instagram_basic</code>, <code>instagram_content_publish</code>: identificar la cuenta profesional de Instagram vinculada y publicar en ella sus Reels.</li>
+</ul>
 <p>La herramienta no lee mensajes, comentarios, suscriptores, seguidores, contactos, estadísticas, ubicación ni ningún otro dato, y no modifica ni borra contenido existente.</p>
 
 <h2>3. Cómo se guardan</h2>
 <p>Los tokens de acceso que entregan TikTok y Google se guardan en archivos locales dentro de la carpeta de usuario del titular, en su propia computadora. No se envían a servidores propios ni de terceros. Los registros de la herramienta no incluyen tokens ni contraseñas.</p>
 
 <h2>4. Con quién se comparten</h2>
-<p>Con nadie. Los datos no se venden, no se ceden y no se usan para publicidad, análisis ni entrenamiento de modelos de IA. La única comunicación es directa entre el equipo del titular y las API oficiales de TikTok y de Google/YouTube.</p>
+<p>Con nadie. Los datos no se venden, no se ceden y no se usan para publicidad, análisis ni entrenamiento de modelos de IA. La única comunicación es directa entre el equipo del titular y las API oficiales de TikTok, Google/YouTube y Meta.</p>
 <p>El uso y la transferencia de la información recibida de las API de Google se ajustan a la <a href="https://developers.google.com/terms/api-services-user-data-policy">Política de datos de usuario de los servicios de API de Google</a>, incluidos los requisitos de uso limitado (<em>Limited Use</em>).</p>
 
 <h2>5. YouTube y Google</h2>
@@ -42,6 +48,7 @@
 <h2>6. Conservación, revocación y eliminación</h2>
 <ul>
 <li><strong>Google/YouTube:</strong> el acceso se revoca en cualquier momento en <a href="https://myaccount.google.com/connections">myaccount.google.com/connections</a> (o en <a href="https://security.google.com/settings/security/permissions">la página de permisos de seguridad de Google</a>).</li>
+<li><strong>Facebook e Instagram:</strong> en Facebook, Configuración → Seguridad → Integraciones empresariales / Apps y sitios web, quitando «HER Publicador».</li>
 <li><strong>TikTok:</strong> en la configuración de seguridad de la cuenta, sección de aplicaciones con permisos (la autorización dura como máximo 365 días).</li>
 <li>La herramienta solo conserva, en la computadora del titular, los tokens y el registro de sus propias publicaciones (identificadores y enlaces). Al borrar sus archivos locales no queda ningún dato.</li>
 </ul>
@@ -56,12 +63,12 @@
 <section id="english" lang="en">
 <h1>Privacy Policy (English)</h1>
 <p class="meta">HER Publicador · Updated December 15, 2026</p>
-<p><strong>What it is.</strong> HER Publicador is a personal tool owned and used only by Henry Reyes («Dr. Henry Reyes»). It runs on his own computer and uploads his own educational engineering videos to his own <strong>TikTok</strong> account (as drafts) and his own <strong>YouTube</strong> channel. It has no other users.</p>
-<p><strong>Data accessed.</strong> Only with the account owner's authorization. TikTok: <code>user.info.basic</code> (open_id and display name, to confirm the target account) and <code>video.upload</code> (sends the owner's video to his TikTok drafts inbox). YouTube: <code>youtube.upload</code> (uploads the owner's videos to his own channel and sets their thumbnails) and <code>youtube.readonly</code> (reads the channel name and ID to confirm the right channel, and the processing and privacy status of the videos the tool itself uploaded). It does not read messages, comments, subscribers, followers, contacts, analytics or location, and it does not modify or delete existing content.</p>
+<p><strong>What it is.</strong> HER Publicador is a personal tool owned and used only by Henry Reyes («Dr. Henry Reyes»). It runs on his own computer and uploads his own educational engineering videos to his own <strong>TikTok</strong> account (as drafts), <strong>YouTube</strong> channel, <strong>Facebook</strong> Page and <strong>Instagram</strong> professional account. It has no other users.</p>
+<p><strong>Data accessed.</strong> Only with the account owner's authorization. TikTok: <code>user.info.basic</code> (open_id and display name, to confirm the target account) and <code>video.upload</code> (sends the owner's video to his TikTok drafts inbox). YouTube: <code>youtube.upload</code> (uploads the owner's videos to his own channel and sets their thumbnails) and <code>youtube.readonly</code> (reads the channel name and ID to confirm the right channel, and the processing and privacy status of the videos the tool itself uploaded). Facebook/Instagram (Meta Graph API): <code>pages_show_list</code>, <code>pages_read_engagement</code>, <code>pages_manage_posts</code> (identify the owner's Page and publish his Reels there); <code>pages_read_user_content</code>, <code>pages_manage_engagement</code> (required by Meta only to set a Reel's thumbnail; comments are never read or answered); <code>instagram_basic</code>, <code>instagram_content_publish</code> (identify the linked Instagram professional account and publish his Reels). It does not read messages, comments, subscribers, followers, contacts, analytics or location, and it does not modify or delete existing content.</p>
 <p><strong>Storage.</strong> Access tokens are stored only in local files on the owner's computer. They are not sent to any other server. Logs never contain tokens or passwords.</p>
-<p><strong>Sharing.</strong> None. Data is not sold, shared, or used for advertising, analytics or AI model training. HER Publicador's use and transfer of information received from Google APIs adheres to the <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>, including the Limited Use requirements.</p>
+<p><strong>Sharing.</strong> None. Data is not sold, shared, or used for advertising, analytics or AI model training. The only communication is directly between the owner's computer and the official TikTok, Google/YouTube and Meta APIs. HER Publicador's use and transfer of information received from Google APIs adheres to the <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>, including the Limited Use requirements.</p>
 <p><strong>YouTube and Google.</strong> HER Publicador uses YouTube API Services. By using it you agree to the <a href="https://www.youtube.com/t/terms">YouTube Terms of Service</a>; see also the <a href="https://policies.google.com/privacy">Google Privacy Policy</a>.</p>
-<p><strong>Retention, revocation and deletion.</strong> Google/YouTube access can be revoked at any time at <a href="https://myaccount.google.com/connections">myaccount.google.com/connections</a> or the <a href="https://security.google.com/settings/security/permissions">Google security settings page</a>; TikTok access in TikTok's security settings (apps with permissions; at most 365 days). The tool only keeps, on the owner's computer, the tokens and a log of its own posts (IDs and links); deleting its local files removes all data.</p>
+<p><strong>Retention, revocation and deletion.</strong> Google/YouTube access can be revoked at any time at <a href="https://myaccount.google.com/connections">myaccount.google.com/connections</a> or the <a href="https://security.google.com/settings/security/permissions">Google security settings page</a>; Facebook/Instagram access in Facebook Settings → Security → Business integrations / Apps and websites (remove «HER Publicador»); TikTok access in TikTok's security settings (apps with permissions; at most 365 days). The tool only keeps, on the owner's computer, the tokens and a log of its own posts (IDs and links); deleting its local files removes all data.</p>
 <p><strong>Children.</strong> The tool is not directed to children and collects no third-party data.</p>
 <p><strong>Contact.</strong> Open an issue at <a href="https://github.com/HenryKings4/her-publicador/issues">github.com/HenryKings4/her-publicador</a> or message the TikTok account «Dr. Henry Reyes».</p>
 </section>
